@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="University logo">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#102A43"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <path d="M64 18L102 39L64 60L26 39L64 18ZM32 46V75L64 94L96 75V46L64 67L32 46Z" fill="#ffffff" opacity="0.96"/>
+  <path d="M50 82V96H78V82H50Z" fill="#10B981"/>
+</svg>
